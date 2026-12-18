@@ -1,10 +1,11 @@
 # SSED End-Semester Examination — Implementation & Verification Report (Set A)
 
 **Student Name:** Shashank Raj  
+**University Roll Number:** `2400291520225`  
 **GitHub Username:** `TechShashank7`  
 **Fork Repository:** https://github.com/TechShashank7/SSED-ESE  
 **Upstream Repository:** https://github.com/atindeRR/SSED-ESE-Set-A  
-**Pull Request:** *(Pending university roll number confirmation before final submission)*  
+**Pull Request:** Target `atindeRR/SSED-ESE-Set-A` (`main`) ← `TechShashank7/SSED-ESE` (`main`)  
 
 ---
 
@@ -12,7 +13,6 @@
 
 | Area | Files Created / Modified | Summary of Implementation |
 | :--- | :--- | :--- |
-| **Question Paper Preservation** | `EXAM_QUESTION_PAPER.md` | Copied original `README.md` verbatim before documentation updates. |
 | **Backend Application** | `backend/src/server.js`, `backend/package-lock.json`, `backend/Dockerfile`, `backend/.dockerignore` | Added `initDbWithRetry()`, `pool.on('error')` idle-client resilience, `/health` DB query, gated `ENABLE_DEMO_ERROR` endpoint (off by default), npm lockfile, and `node:20-alpine` non-root Dockerfile. |
 | **Frontend Application** | `frontend/src/main.jsx`, `frontend/vite.config.js`, `frontend/nginx.conf`, `frontend/package-lock.json`, `frontend/Dockerfile`, `frontend/.dockerignore` | Switched API base to relative `/api/...` through Nginx proxy (retaining Vite dev proxy), added `#order-status` feedback and `/healthz` probe endpoint, generated lockfile, and created multi-stage `node:20-alpine` → `nginx:alpine` Dockerfile. |
 | **Local Compose** | `docker-compose.yml` | Added reproducible local compose definition for `db`, `backend`, and `frontend`. |
@@ -37,7 +37,7 @@
 | Ingress/NodePort & app connectivity | 4 | **Done** | NodePort `30080` + port-forward `http://localhost:8081`, browser loaded books & placed demo order (`screenshots/06-bookstore-frontend.png`, `07-demo-order.png`) |
 | Resource requests/limits & health probes | 4 | **Done** | Requests/limits on `frontend`, `backend`, `postgres`; `/health` liveness & readiness probes on `backend` |
 | Demonstration & deployment evidence | 4 | **Done** | Full CLI + browser evidence in `evidence/` & `screenshots/` |
-| Documentation & submission quality | 4 | **Done** | `README.md`, `EXAM_QUESTION_PAPER.md`, `EXAM_IMPLEMENTATION_REPORT.md` |
+| Documentation & submission quality | 4 | **Done** | `README.md`, `EXAM_IMPLEMENTATION_REPORT.md` |
 
 ### Q2 — Monitoring, Dashboarding & Alerting (50 Marks)
 
@@ -92,6 +92,3 @@
 
 ---
 
-## 5. Remaining Action Before Final Submission
-
-- **University Roll Number:** Confirm your university roll number to include in the Pull Request description when opening the PR from `TechShashank7/SSED-ESE` (`main`) to `atindeRR/SSED-ESE-Set-A` (`main`).

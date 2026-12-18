@@ -1,6 +1,5 @@
 # Online Bookstore — Containerization, Kubernetes Deployment, Prometheus Monitoring & Grafana Alerting
 
-> **Original Exam Question Paper:** Preserved verbatim in [`EXAM_QUESTION_PAPER.md`](./EXAM_QUESTION_PAPER.md).  
 > **Implementation & Verification Report:** See [`EXAM_IMPLEMENTATION_REPORT.md`](./EXAM_IMPLEMENTATION_REPORT.md).
 
 ---
